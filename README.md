@@ -11,7 +11,6 @@
                                                                        
 
 using python 3.10                                                                       
-
 ## Best priorities (ordered):
 1. Correctness: Does the solution handle all valid inputs and edge cases?
 
@@ -25,24 +24,24 @@ using python 3.10
 4. Readability: Is the solution understandable and maintainable?
 
 ## Review strategy: 
-1. ### Active recall — 10 minutes
+1. ### Active recall — 10 minutes (min 90-80)
 
     Without notes, explain yesterday's algorithm, its time and space complexity, and when you'd use it. Reimplement a key operation from memory.
 
-2. ### Assess current understanding - 5-10 minutes
+2. ### Assess current understanding - 10 minutes (min 80-70)
     
     read the premise for the days problem, and identify the best solution before reviewing the concept
-3. ### Learn the concept — 15–20 minutes
+3. ### Learn the concept — 15–20 minutes (min 70-50)
 
     Study the data structure or algorithm, why it works, its complexity, and the situations where it's useful. Implement the core algorithm without copying code.
 
 
-4. ### Solve problems — 35–45 minutes
+4. ### Solve problems — 35–45 minutes (min 50-5)
 
     Attempt the day's problems before reading solutions. If stuck after 20–25 minutes, use a hint, then close the solution and implement it yourself.
 
 
-5. ### Consolidate — 10 minutes
+5. ### Consolidate — 5 minutes (min 5-0)
 
     Record the pattern, key insight, complexity, mistakes, and one clue that would help you recognize the pattern in another problem.
 
